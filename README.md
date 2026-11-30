@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Naincy33/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Naincy33/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/Naincy33/leetcode/tree/master/0835-image-overlap) |
+| [0875-koko-eating-bananas](https://github.com/Naincy33/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Naincy33/leetcode/tree/master/0877-stone-game) |
 | [1122-relative-sort-array](https://github.com/Naincy33/leetcode/tree/master/1122-relative-sort-array) |
 | [1140-stone-game-ii](https://github.com/Naincy33/leetcode/tree/master/1140-stone-game-ii) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/Naincy33/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Naincy33/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Naincy33/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0875-koko-eating-bananas](https://github.com/Naincy33/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Naincy33/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2540-minimum-common-value](https://github.com/Naincy33/leetcode/tree/master/2540-minimum-common-value) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Naincy33/leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
